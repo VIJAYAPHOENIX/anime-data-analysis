@@ -1,0 +1,60 @@
+{
+  "name": "Anime Dashboard Theme",
+  "dataColors": [
+    "#00B4D8",
+    "#FF70A6",
+    "#CDB4DB",
+    "#FFE066",
+    "#9BF6FF",
+    "#A0C4FF",
+    "#BDB2FF",
+    "#FFD6A5",
+    "#FDFFB6",
+    "#FFADAD"
+  ],
+  "background": "#FAFAFA",
+  "foreground": "#333333",
+  "tableAccent": "#00B4D8",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "titleText": [
+          {
+            "color": { "solid": { "color": "#333333" } },
+            "fontSize": 13,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "labelText": [
+          {
+            "color": { "solid": { "color": "#555555" } },
+            "fontSize": 11,
+            "fontFamily": "Segoe UI"
+          }
+        ],
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 5
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labelText": [
+          {
+            "color": { "solid": { "color": "#333333" } },
+            "fontSize": 12
+          }
+        ],
+        "categoryLabel": [
+          {
+            "color": { "solid": { "color": "#777777" } },
+            "fontSize": 11
+          }
+        ]
+      }
+    }
+  }
+}
